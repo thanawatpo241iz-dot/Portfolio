@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio / Thanawat</title>
+    <!-- นำเข้าฟอนต์ Kanit จาก Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- ดึงไอคอนและโลโก้จาก Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- เชื่อมโยงไปยังไฟล์ CSS ภายนอก -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- เชื่อมโยงไปยังไฟล์ JavaScript สำหรับเอฟเฟกต์พิมพ์ตัวอักษร -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- แถบเมนูด้านบน (Header) -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">Portfolio</a>
+            <nav>
+                <ul>
+                    <li><a href="#hero">หน้าแรก</a></li>
+                    <li><a href="#about">เกี่ยวกับฉัน</a></li>
+                    <li><a href="#contact">ติดต่อ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ส่วนต้อนรับ (Hero) -->
+    <section id="hero">
+        <div class="hero-text">
+            <!-- ส่วนนี้ใช้สแปนเพื่อทำเอฟเฟกต์ตัวอักษรพิมพ์ดีดขยับได้ -->
+            <h1>Hello , My Name</h1>
+            <h1><span id="typing-text"></span><span class="cursor">|</span></h1>
+            <h2>ยินดีต้อนรับสู่พื้นที่รวบรวมผลงานและความสามารถ</h2>
+            <p>
+                ผมมุ่งมั่นในการสร้างสรรค์ผลงานคุณภาพและการพัฒนาตนเองอย่างต่อเนื่องเพื่อตอบโจทย์ความต้องการของผู้ใช้งาน พร้อมเรียนรู้เทคโนโลยีใหม่ๆ อยู่เสมอ
+            </p>
+            <!-- แทนที่ปุ่มเดิมในส่วน Hero ด้วยโค้ดนี้ได้เลยครับ -->
+<a href="https://drive.google.com/drive/folders/1NNpKHQ3bPxOAw9UZ9Gj9E-uliUaR2Uic?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn">
+    <i class="fa-solid fa-paper-plane"></i> ผลงานของฉัน
+</a>
+        </div>
+        <div class="hero-img">
+            <div class="avatar-placeholder">
+                <!-- ใส่ชื่อไฟล์รูปของคุณตรง src -->
+                <img src="profile.jpg" alt="รูปโปรไฟล์ของฉัน" class="profile-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- ส่วนประวัติส่วนตัว (About) -->
+    <section id="about">
+        <h2 class="section-title">เกี่ยวกับฉัน</h2>
+        <p>
+            จุดเริ่มต้นของผมเริ่มจากการเรียนรู้ด้าน Graphic Design ซึ่งทำให้ผมเข้าใจเรื่อง Visual, Layout และความสวยงามที่ตอบโจทย์ผู้ใช้งาน แต่เมื่อโลกหมุนเข้าสู่ยุคดิจิทัล ผมเริ่มสนใจว่างานออกแบบเหล่านั้นจะกลายมาเป็นซอฟต์แวร์หรือระบบที่ใช้งานได้จริงได้อย่างไร นั่นจึงเป็นเหตุผลที่ผมตัดสินใจย้ายมาลุยในสาย เทคโนโลยีคอมพิวเตอร์ (Tech & Programming)
+            การได้เรียนรู้ทั้งการออกแบบและการเขียนโค้ด (เช่น HTML/CSS, JavaScript หรือ Embedded Systems) ทำให้ผมสนุกกับการคิดค้นและพัฒนา Digital Products ที่ไม่ใช่แค่ทำงานได้ดี แต่ต้องมี User Experience (UX/UI) ที่ดีเยี่ยมด้วยครับ
+        </p>
+    </section>
+
+    <!-- ส่วนติดต่อเรา (Contact) -->
+    <div class="contact-container" id="contact">
+        <div class="contact-content">
+            <h2 class="section-title">ร่วมงานกับผม</h2>
+            <p>ยินดีที่ได้รู้จักครับ! หากคุณสนใจในผลงานของผมหรือต้องการร่วมงาน มีข้อสงสัยเพิ่มเติม สามารถติดต่อผมตามช่องทางด้านล่างนี้ได้โดยตรงเลยครับ</p>
+            
+            <div class="contact-links">
+                <!-- GitHub -->
+                <a href="https://github.com/thanawatpo241iz-dot" target="_blank" class="contact-item">
+                    <i class="fa-brands fa-github" style="color: #24292e;"></i> 
+                    <span>GitHub ของฉัน</span>
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ส่วนท้ายหน้าเว็บ (Footer) -->
+    <footer>
+        <p>&copy; 2026 Thanawat. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
